@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dice Roller</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+<h1>Dice Roller</h1>
+<p class="sub">Pick a die, choose how many, and roll. The dice appear on screen and animate to their final values.</p>
+</header>
+
+
+<main class="app">
+<form id="controls" class="controls" autocomplete="off">
+<label for="sides">Die</label>
+<select id="sides">
+<option value="4">d4</option>
+<option value="6" selected>d6</option>
+<option value="8">d8</option>
+<option value="10">d10</option>
+<option value="12">d12</option>
+<option value="20">d20</option>
+</select>
+
+
+<label for="count">Count</label>
+<input id="count" type="number" min="1" max="30" step="1" value="3" inputmode="numeric" />
+
+
+<button id="rollBtn" class="btn primary" type="submit">Roll</button>
+<button id="clearBtn" class="btn" type="button">Clear</button>
+</form>
+
+
+<section class="tray-section">
+<h2>Dice Tray</h2>
+<div id="tray" class="dice-tray" aria-label="Rolled dice"></div>
+<p id="summary" class="summary" role="status" aria-live="polite">Ready.</p>
+</section>
+
+
+<aside class="history-section">
+<h2>History</h2>
+<ul id="history" class="history" aria-live="polite"></ul>
+</aside>
+</main>
+
+
+<footer class="site-footer">
+<small>Pure HTML/CSS/JS • No images required</small>
+</footer>
+
+
+<script src="app.js" defer></script>
+</body>
+</html>
